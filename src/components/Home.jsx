@@ -14,13 +14,7 @@ function Home(){
 
             <h4 className='socials_heading'>Follow Us</h4>
             <h4 className='socials_heading'>Socials</h4>
-            <div>
-                {/* Make these all icons */}
-                <ul className='socials_list'>
-                    <a className='social_icon' href="https://www.instagram.com/fds_youth/">Instagram</a>
-                    <a className='social_icon' href="https://www.facebook.com/FDSyouthministry/" alt="Facebook">Facebook</a> 
-                </ul>
-            </div>
+            <div></div>
             <div className='site_footer_container'>
                 <p className='footer_text'>Place Holder Text</p>
             </div>
